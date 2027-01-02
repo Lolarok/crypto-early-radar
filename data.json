@@ -1,214 +1,214 @@
 {
-  "generated_at": "2027-01-01T14:02:42.245161+00:00",
+  "generated_at": "2027-01-02T12:43:23.094402+00:00",
   "fear_greed": {
-    "index": 19,
-    "trend": 4,
+    "index": 12,
+    "trend": -4,
     "label": "Extreme Fear"
   },
   "projects": [
     {
       "symbol": "KAITO",
-      "score": 85.0,
+      "score": 83.4,
       "breakdown": {
         "ath_discount": 25,
         "vol_momentum": 20,
-        "price_7d": 12.9,
-        "fg_contrarian": 12.2,
+        "price_7d": 10.2,
+        "fg_contrarian": 13.2,
         "github": 5.0,
         "mcap_upside": 10
       },
-      "price": 0.109504,
-      "mcap_m": 26.433915,
-      "p7d": -4.2107,
-      "ath_chg": -96.2034,
-      "volume": 8086116
-    },
-    {
-      "symbol": "RESOLV",
-      "score": 81.6,
-      "breakdown": {
-        "ath_discount": 25,
-        "vol_momentum": 20,
-        "price_7d": 9.5,
-        "fg_contrarian": 12.2,
-        "github": 5.0,
-        "mcap_upside": 10
-      },
-      "price": 0.00694541,
-      "mcap_m": 3.700222,
-      "p7d": -11.0349,
-      "ath_chg": -98.29995,
-      "volume": 5513844
-    },
-    {
-      "symbol": "ENA",
-      "score": 70.0,
-      "breakdown": {
-        "ath_discount": 25,
-        "vol_momentum": 10.1,
-        "price_7d": 13.7,
-        "fg_contrarian": 12.2,
-        "github": 5.0,
-        "mcap_upside": 4
-      },
-      "price": 0.128858,
-      "mcap_m": 1751.653764,
-      "p7d": -2.5115,
-      "ath_chg": -91.50969,
-      "volume": 221282148
-    },
-    {
-      "symbol": "SUI",
-      "score": 69.3,
-      "breakdown": {
-        "ath_discount": 24.8,
-        "vol_momentum": 6.9,
-        "price_7d": 12.2,
-        "fg_contrarian": 12.2,
-        "github": 12.1,
-        "mcap_upside": 1
-      },
-      "price": 0.564888,
-      "mcap_m": 2349.576841,
-      "p7d": -5.518,
-      "ath_chg": -89.43456,
-      "volume": 203665189
+      "price": 0.099784,
+      "mcap_m": 24.086739,
+      "p7d": -9.5601,
+      "ath_chg": -96.54041,
+      "volume": 8066432
     },
     {
       "symbol": "DRIFT",
-      "score": 68.3,
+      "score": 82.3,
       "breakdown": {
         "ath_discount": 25,
         "vol_momentum": 20,
-        "price_7d": 0.8,
-        "fg_contrarian": 12.2,
+        "price_7d": 13.8,
+        "fg_contrarian": 13.2,
         "github": 0.3,
         "mcap_upside": 10
       },
-      "price": 0.00655205,
-      "mcap_m": 4.81,
-      "p7d": 1.6353,
-      "ath_chg": -99.74841,
-      "volume": 4032256
+      "price": 0.00611271,
+      "mcap_m": 4.487301,
+      "p7d": -2.4249,
+      "ath_chg": -99.76528,
+      "volume": 1978246
     },
     {
-      "symbol": "VIRTUAL",
-      "score": 67.4,
+      "symbol": "RESOLV",
+      "score": 81.3,
       "breakdown": {
         "ath_discount": 25,
-        "vol_momentum": 8.6,
-        "price_7d": 9.7,
-        "fg_contrarian": 12.2,
-        "github": 5.0,
-        "mcap_upside": 7
-      },
-      "price": 0.294185,
-      "mcap_m": 193.680111,
-      "p7d": -10.6455,
-      "ath_chg": -94.19181,
-      "volume": 20818477
-    },
-    {
-      "symbol": "ONDO",
-      "score": 63.1,
-      "breakdown": {
-        "ath_discount": 25,
-        "vol_momentum": 8.8,
+        "vol_momentum": 20,
         "price_7d": 8.1,
-        "fg_contrarian": 12.2,
+        "fg_contrarian": 13.2,
         "github": 5.0,
-        "mcap_upside": 4
+        "mcap_upside": 10
       },
-      "price": 0.139741,
-      "mcap_m": 679.268384,
-      "p7d": -13.7132,
-      "ath_chg": -93.47054,
-      "volume": 74966865
+      "price": 0.00664442,
+      "mcap_m": 3.540105,
+      "p7d": -13.7602,
+      "ath_chg": -98.37362,
+      "volume": 4160634
     },
     {
-      "symbol": "JUP",
-      "score": 62.8,
+      "symbol": "ENA",
+      "score": 75.4,
       "breakdown": {
-        "ath_discount": 25.0,
-        "vol_momentum": 2.2,
-        "price_7d": 14.4,
-        "fg_contrarian": 12.2,
+        "ath_discount": 25,
+        "vol_momentum": 18.8,
+        "price_7d": 9.4,
+        "fg_contrarian": 13.2,
         "github": 5.0,
         "mcap_upside": 4
       },
-      "price": 0.201106,
-      "mcap_m": 683.990616,
-      "p7d": -1.166,
-      "ath_chg": -89.94475,
-      "volume": 18845784
+      "price": 0.113214,
+      "mcap_m": 1538.99686,
+      "p7d": -11.1899,
+      "ath_chg": -92.54046,
+      "volume": 361595635
     },
     {
       "symbol": "BERA",
-      "score": 62.5,
+      "score": 72.2,
       "breakdown": {
         "ath_discount": 25,
-        "vol_momentum": 14.2,
-        "price_7d": 0.9,
-        "fg_contrarian": 12.2,
+        "vol_momentum": 12.6,
+        "price_7d": 11.2,
+        "fg_contrarian": 13.2,
         "github": 0.2,
         "mcap_upside": 10
       },
-      "price": 0.069986,
-      "mcap_m": 26.806174,
-      "p7d": 1.7192,
-      "ath_chg": -99.52799,
-      "volume": 4766115
+      "price": 0.062077,
+      "mcap_m": 23.781751,
+      "p7d": -7.5662,
+      "ath_chg": -99.58133,
+      "volume": 3737583
     },
     {
-      "symbol": "GRASS",
-      "score": 57.2,
+      "symbol": "SUI",
+      "score": 69.9,
       "breakdown": {
         "ath_discount": 25,
-        "vol_momentum": 3.5,
-        "price_7d": 4.5,
-        "fg_contrarian": 12.2,
-        "github": 5.0,
-        "mcap_upside": 7
+        "vol_momentum": 8.1,
+        "price_7d": 10.4,
+        "fg_contrarian": 13.2,
+        "github": 12.1,
+        "mcap_upside": 1
       },
-      "price": 0.348452,
-      "mcap_m": 259.8243,
-      "p7d": 9.022,
-      "ath_chg": -91.04754,
-      "volume": 11468298
+      "price": 0.519289,
+      "mcap_m": 2170.685634,
+      "p7d": -9.1118,
+      "ath_chg": -90.28742,
+      "volume": 220689690
     },
     {
       "symbol": "PENDLE",
-      "score": 55.4,
+      "score": 69.8,
       "breakdown": {
-        "ath_discount": 24.1,
-        "vol_momentum": 11.1,
-        "price_7d": 1.0,
-        "fg_contrarian": 12.2,
+        "ath_discount": 24.4,
+        "vol_momentum": 11.7,
+        "price_7d": 13.3,
+        "fg_contrarian": 13.2,
         "github": 0.2,
         "mcap_upside": 7
       },
-      "price": 1.001,
-      "mcap_m": 174.479022,
-      "p7d": 1.9528,
-      "ath_chg": -86.65901,
-      "volume": 24105171
+      "price": 0.918171,
+      "mcap_m": 160.082843,
+      "p7d": -3.339,
+      "ath_chg": -87.76338,
+      "volume": 23351261
+    },
+    {
+      "symbol": "VIRTUAL",
+      "score": 66.0,
+      "breakdown": {
+        "ath_discount": 25,
+        "vol_momentum": 10.2,
+        "price_7d": 5.6,
+        "fg_contrarian": 13.2,
+        "github": 5.0,
+        "mcap_upside": 7
+      },
+      "price": 0.264816,
+      "mcap_m": 174.350869,
+      "p7d": -18.8837,
+      "ath_chg": -94.77166,
+      "volume": 22218386
+    },
+    {
+      "symbol": "GRASS",
+      "score": 62.1,
+      "breakdown": {
+        "ath_discount": 25,
+        "vol_momentum": 3.1,
+        "price_7d": 8.8,
+        "fg_contrarian": 13.2,
+        "github": 5.0,
+        "mcap_upside": 7
+      },
+      "price": 0.358496,
+      "mcap_m": 267.395536,
+      "p7d": 17.6302,
+      "ath_chg": -90.78951,
+      "volume": 10317440
+    },
+    {
+      "symbol": "JUP",
+      "score": 60.4,
+      "breakdown": {
+        "ath_discount": 25,
+        "vol_momentum": 2.3,
+        "price_7d": 10.9,
+        "fg_contrarian": 13.2,
+        "github": 5.0,
+        "mcap_upside": 4
+      },
+      "price": 0.17955,
+      "mcap_m": 610.795349,
+      "p7d": -8.2137,
+      "ath_chg": -91.02257,
+      "volume": 17242786
+    },
+    {
+      "symbol": "ONDO",
+      "score": 60.2,
+      "breakdown": {
+        "ath_discount": 25,
+        "vol_momentum": 7.0,
+        "price_7d": 6.0,
+        "fg_contrarian": 13.2,
+        "github": 5.0,
+        "mcap_upside": 4
+      },
+      "price": 0.127254,
+      "mcap_m": 619.639463,
+      "p7d": -17.988,
+      "ath_chg": -94.05401,
+      "volume": 54270872
     },
     {
       "symbol": "HYPE",
-      "score": 26.1,
+      "score": 41.2,
       "breakdown": {
-        "ath_discount": 7.2,
-        "vol_momentum": 3.5,
-        "price_7d": 1.9,
-        "fg_contrarian": 12.2,
+        "ath_discount": 8.6,
+        "vol_momentum": 3.8,
+        "price_7d": 14.2,
+        "fg_contrarian": 13.2,
         "github": 0.4,
         "mcap_upside": 1
       },
-      "price": 72.59,
-      "mcap_m": 17040.854795,
-      "p7d": 3.8554,
-      "ath_chg": -25.89901,
-      "volume": 746664295
+      "price": 67.72,
+      "mcap_m": 15885.465629,
+      "p7d": -1.5165,
+      "ath_chg": -30.8667,
+      "volume": 752530838
     }
   ]
 }
